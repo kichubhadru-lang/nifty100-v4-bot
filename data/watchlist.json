@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "market": {
     "allowed": true,
-    "nifty_change_pct": 0.79,
+    "nifty_change_pct": 0.22,
     "nifty_above_50dma": true,
-    "vix": 14.85
+    "vix": 14.37
   },
   "candidates": [],
   "errors": []
