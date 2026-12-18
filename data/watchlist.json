@@ -1,44 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "market": {
     "allowed": true,
-    "nifty_change_pct": -0.03,
+    "nifty_change_pct": 0.27,
     "nifty_above_50dma": true,
-    "vix": 14.16
+    "vix": 13.39
   },
-  "candidates": [
-    {
-      "symbol": "LTM.NS",
-      "close": 4195.0,
-      "change_pct": -3.0,
-      "distance_200dma": -0.32,
-      "avg_value_20d": 2020518727.9889405,
-      "volume_ratio": 1.61,
-      "rsi": 43.18,
-      "new_52w_low": false,
-      "market_cap": 1243804729344,
-      "roe": 0.21041,
-      "debt_to_equity": 9.186,
-      "profit_margin": 0.11491,
-      "revenue_growth": 0.136,
-      "earnings_growth": -0.003,
-      "component_scores": {
-        "fundamental": 69.32,
-        "technical": 90.64,
-        "market": 98.61,
-        "liquidity": 100.0,
-        "news": 100.0
-      },
-      "score": 87.71,
-      "weights": {
-        "fundamental": 30.0,
-        "technical": 30.0,
-        "market": 20.0,
-        "liquidity": 10.0,
-        "news": 10.0
-      },
-      "blocked_headlines": []
-    }
-  ],
+  "candidates": [],
   "errors": []
 }
