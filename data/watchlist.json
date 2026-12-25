@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "market": {
     "allowed": true,
     "nifty_change_pct": -0.96,
     "nifty_above_50dma": true,
-    "vix": 12.65
+    "vix": 12.66
   },
   "candidates": [
     {
@@ -12,8 +12,8 @@
       "close": 412.4,
       "change_pct": -2.72,
       "distance_200dma": 0.32,
-      "avg_value_20d": 5381881398.147707,
-      "volume_ratio": 1.45,
+      "avg_value_20d": 5378008838.485021,
+      "volume_ratio": 1.44,
       "rsi": 48.42,
       "new_52w_low": false,
       "market_cap": 3014552715264,
