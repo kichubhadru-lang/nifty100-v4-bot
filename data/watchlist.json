@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "market": {
     "allowed": true,
     "nifty_change_pct": -0.96,
@@ -16,7 +16,7 @@
       "volume_ratio": 1.44,
       "rsi": 48.42,
       "new_52w_low": false,
-      "market_cap": 3014552715264,
+      "market_cap": 3024786554880,
       "roe": 0.26748,
       "debt_to_equity": 0.324,
       "profit_margin": 0.21150999,
