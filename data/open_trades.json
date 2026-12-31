@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "trade_id": "20261231-HAL",
+    "symbol": "HAL.NS",
+    "signal_date": "2026-12-30",
+    "entry_date": "2026-12-31",
+    "entry": 5420.0,
+    "stop": 5352.25,
+    "target1": 5528.4,
+    "target2": 5582.6,
+    "quantity": 14,
+    "capital": 100000.0,
+    "capital_used": 75880.0,
+    "risk_budget": 1000.0,
+    "actual_stop_risk": 948.5,
+    "estimated_cost": 227.64,
+    "status": "OPEN",
+    "total_score": 91.96,
+    "fundamental_score": 87.28,
+    "technical_score": 98.92,
+    "market_score": 80.5,
+    "liquidity_score": 100.0,
+    "news_score": 100.0
+  }
+]
